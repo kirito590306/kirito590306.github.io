@@ -22,6 +22,7 @@ Live site: https://kirito590306.github.io/
 ## Editing
 
 - Content lives in `index.html`; colors, fonts and spacing are CSS variables at the top of `assets/css/theme-luka.css`.
+- The page is bilingual (English / 中文). The `I18N` dictionary near the bottom of `index.html` holds both language versions of every string; the nav button switches language and saves the choice in `localStorage('lang')`.
 - The Friends section is `#friends` in `index.html`; the card styles are at the bottom of `theme-luka.css`.
 - Replace `assets/cv/Erkun_Zhang_CV.pdf` and the avatar to update the CV and photo.
 

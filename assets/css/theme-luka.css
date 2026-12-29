@@ -1030,3 +1030,36 @@ body.theme-luka .friend-card:hover .friend-arrow {
     grid-template-columns: 1fr;
   }
 }
+
+/* --- Language toggle (EN / 中文) --- */
+body.theme-luka .nav-right .lang-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  line-height: 1.4;
+}
+
+/* --- Chinese typography fallbacks --- */
+html[lang="zh-CN"] body.theme-luka {
+  --luka-font-sans: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --luka-font-serif: "Newsreader", "Songti SC", "STSong", "Noto Serif SC", "SimSun", Georgia, serif;
+}
+
+html[lang="zh-CN"] body.theme-luka .site-name {
+  letter-spacing: 0.06em;
+}
+
+html[lang="zh-CN"] body.theme-luka .site-name-cn {
+  letter-spacing: 0.08em;
+  margin-left: 0.08em;
+}
+
+html[lang="zh-CN"] body.theme-luka .section-title {
+  letter-spacing: 0.01em;
+}
+
+html[lang="zh-CN"] body.theme-luka .exp-title,
+html[lang="zh-CN"] body.theme-luka .site-tagline {
+  letter-spacing: 0;
+}
