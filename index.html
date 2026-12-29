@@ -114,13 +114,13 @@
       <div class="section" id="about">
         <h2 class="section-title" data-i18n="about_title">About Me</h2>
         <div class="section-body">
-          <p data-i18n-html="about_p1">Hi, I am <strong>Erkun Zhang</strong> (张二坤), a master's student in Agronomy and Seed Industry at the College of Agronomy, Henan Agricultural University, supervised by <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>. I expect to graduate in June 2027. Since March 2025 I have been an algorithm engineer intern at Henan iFLYTEK, leading the algorithm team for the smart cattle project at Changchun Haoyue Group and developing core algorithms for COFCO Joycome's smart pig farms.</p>
+          <p data-i18n-html="about_p1">I'm <strong>Erkun Zhang</strong> (张二坤), a master's student in Agronomy and Seed Industry at Henan Agricultural University. My supervisor is <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>, and I'll finish my degree in June 2027. Since March 2025 I've been an algorithm engineer intern at Henan iFLYTEK, where I lead the algorithm team for Changchun Haoyue's smart cattle project and work on core algorithms for COFCO Joycome's smart pig farms.</p>
 
-          <p data-i18n-html="about_p2">My work sits in agricultural computer vision, from field images to livestock barns: bringing crop&ndash;disease taxonomy into semantic segmentation, building compact vision&ndash;language models with retrieval-augmented agronomy knowledge, and taking vision models into production on cattle and pig farms. I am the first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026).</p>
+          <p data-i18n-html="about_p2">My research is computer vision for crops. I'm first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026), which uses the crop&ndash;disease taxonomy to keep similar-looking lesions on different crops apart; my thesis is a small vision&ndash;language model with retrieval-augmented agronomy knowledge. On the farm side I build the models that actually run in the barns: counting, posture, depth-camera weight estimation, and the dispatch platform behind them.</p>
 
-          <div class="hl-band" data-i18n-html="about_highlights"><span class="hl"><b>8</b> algorithm tasks</span><span class="hl"><b>5</b> production engines</span><span class="hl"><b>10,000+</b> annotated frames</span><span class="hl"><b>99%+</b> counting &amp; posture accuracy</span></div>
+          <div class="hl-band" data-i18n-html="about_highlights"><span class="hl"><b>8</b> algorithm tasks</span><span class="hl"><b>5</b> production engines</span><span class="hl"><b>99%+</b> counting &amp; posture accuracy</span><span class="hl"><b>&plusmn;4%</b> weight error</span></div>
 
-          <p class="opportunity-note" data-i18n-html="about_note"><strong>Open to opportunities:</strong> I am looking for algorithm engineering positions in agricultural computer vision and precision livestock farming. Please feel free to reach out at <a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>.</p>
+          <p class="opportunity-note" data-i18n-html="about_note">I'm looking for algorithm engineering roles in agricultural computer vision or precision livestock farming. Email is the best way to reach me: <a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>.</p>
 
           <div class="cv-row">
             <a class="btn-cv" href="assets/cv/Erkun_Zhang_CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="btn_cv">Download my CV</span></a>
@@ -183,7 +183,7 @@
               <p class="exp-role-lead" data-i18n="exp_cow_lead">As algorithm team lead, owned the full chain for a smart cattle farm (fattening barns, cow barns and a test paddock) &mdash; scoping, camera and UWB deployment, data, five production algorithm engines and an AI dispatch platform.</p>
               <div class="exp-tech" data-i18n-html="exp_cow_tech"><span>YOLOv8L-seg</span><span>UNet + MLP</span><span>Active stereo depth</span><span>UWB</span><span>ONNX / T4</span><span>Dispatch platform</span></div>
               <ul class="exp-role-list" data-i18n-html="exp_cow_list">
-                <li><strong>Project &amp; on-site deployment:</strong> turned the farm's counting, feeding and individual-monitoring needs into 8 algorithm tasks and managed the team's work; defined camera heights and image-capture rules per task, coordinated with the farm, the UWB vendor, installation engineers and the platform front-end team; built 10,000+ annotated frames (cumulative).</li>
+                <li><strong>Project &amp; on-site deployment:</strong> turned the farm's counting, feeding and individual-monitoring needs into 8 algorithm tasks and managed the team's work; defined camera heights and image-capture rules per task, coordinated with the farm, the UWB vendor, installation engineers and the platform front-end team.</li>
                 <li><strong>Counting &amp; posture engines:</strong> YOLOv8L-seg instance segmentation on fisheye images from the rail inspection robot and fixed cameras; counting and posture engines reach 99%+ accuracy in field operation (engine metric), and the posture model's validation mask mAP50 is 0.981.</li>
                 <li><strong>Residual-feed engine:</strong> grades the whole trough from gimbal images captured at the middle stop of each pen; field accuracy 95%+.</li>
                 <li><strong>Weight estimation:</strong> built the dataset with an active stereo depth camera and trained a segmentation-and-regression model to predict cattle weight; weight error &plusmn;4%.</li>
@@ -196,40 +196,12 @@
                   <img src="assets/img/haoyue-weight-depth.webp" alt="Paired RGB, depth and cow-mask panels from the depth camera above the weigh station" width="1240" height="320" loading="lazy" decoding="async">
                   <figcaption data-i18n-html="gal_depth"><b>Depth-based weight estimation.</b> Paired RGB, depth and cow-mask frames from the active stereo depth camera above the weigh station &mdash; the depth map is what the model sees.</figcaption>
                 </figure>
-                <figure>
-                  <img src="assets/img/haoyue-weight-seg.webp" alt="YOLOv8L-seg cow masks at the weigh station" width="1480" height="709" loading="lazy" decoding="async">
-                  <figcaption data-i18n-html="gal_weight_seg"><b>Weight pre-filter.</b> YOLOv8L-seg isolates the cow at the weigh station before the depth model runs.</figcaption>
-                </figure>
-                <figure>
-                  <img src="assets/img/haoyue-counting.webp" alt="Fattening-barn counting with instance masks on fisheye images" width="985" height="829" loading="lazy" decoding="async">
-                  <figcaption data-i18n-html="gal_count"><b>Fattening-barn counting.</b> YOLOv8L-seg instance masks on fisheye images from the rail inspection robot (4&ndash;5 head per pen view).</figcaption>
-                </figure>
-                <figure>
-                  <img src="assets/img/haoyue-cowbarn.webp" alt="Cow-barn counting on fixed-camera fisheye frames" width="1267" height="829" loading="lazy" decoding="async">
-                  <figcaption data-i18n-html="gal_cowbarn"><b>Cow-barn counting.</b> Fixed-camera fisheye frames with 47&ndash;60 head per view.</figcaption>
-                </figure>
-                <figure>
-                  <img src="assets/img/haoyue-posture.webp" alt="Standing and lying posture segmentation masks on fisheye images" width="985" height="829" loading="lazy" decoding="async">
-                  <figcaption data-i18n-html="gal_posture"><b>Posture segmentation.</b> Standing / lying instance masks; validation mask mAP50 0.981.</figcaption>
-                </figure>
-                <figure>
-                  <img src="assets/img/haoyue-feed.webp" alt="Residual-feed grading examples from gimbal images" width="728" height="664" loading="lazy" decoding="async">
-                  <figcaption data-i18n-html="gal_feed"><b>Residual-feed grading.</b> Whole-trough grading from gimbal images: none / little / medium / much.</figcaption>
-                </figure>
-                <figure>
-                  <img src="assets/img/haoyue-uwb.webp" alt="Real-time UWB tag positions by pen on the farm platform" width="1400" height="833" loading="lazy" decoding="async">
-                  <figcaption data-i18n-html="gal_uwb"><b>UWB positioning.</b> Real-time ear-tag positions mapped to pens on the farm platform.</figcaption>
-                </figure>
                 <figure class="wide">
                   <img src="assets/img/haoyue-platform.webp" alt="AI dispatch platform overview with engines, routes and task logs" width="1600" height="930" loading="lazy" decoding="async">
                   <figcaption data-i18n-html="gal_platform"><b>AI dispatch platform.</b> Engine registry, routing, release snapshots and task logs for 5 engines.</figcaption>
                 </figure>
-                <figure class="wide">
-                  <img src="assets/img/haoyue-routing.webp" alt="Routing policy list and flow topology of the dispatch platform" width="1600" height="930" loading="lazy" decoding="async">
-                  <figcaption data-i18n-html="gal_routing"><b>Routing policies.</b> One entry API routed to counting, posture, feed and weight pipelines by barn and stop point.</figcaption>
-                </figure>
               </div>
-              <div class="exp-stats" data-i18n-html="exp_cow_stats"><span class="exp-stat"><b>10,000+</b> annotated frames</span><span class="exp-stat"><b>99%+</b> counting &amp; posture</span><span class="exp-stat"><b>95%+</b> residual feed</span><span class="exp-stat"><b>&plusmn;4%</b> weight error</span><span class="exp-stat"><b>95%</b> UWB&ndash;vision ID</span></div>
+              <div class="exp-stats" data-i18n-html="exp_cow_stats"><span class="exp-stat"><b>99%+</b> counting &amp; posture</span><span class="exp-stat"><b>95%+</b> residual feed</span><span class="exp-stat"><b>&plusmn;4%</b> weight error</span><span class="exp-stat"><b>95%</b> UWB&ndash;vision ID</span></div>
             </article>
 
             <article class="exp-role">
@@ -404,10 +376,10 @@
           nav_awards: 'Awards',
           nav_friends: 'Friends',
           about_title: 'About Me',
-          about_p1: 'Hi, I am <strong>Erkun Zhang</strong> (张二坤), a master\'s student in Agronomy and Seed Industry at the College of Agronomy, Henan Agricultural University, supervised by <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>. I expect to graduate in June 2027. Since March 2025 I have been an algorithm engineer intern at Henan iFLYTEK, leading the algorithm team for the smart cattle project at Changchun Haoyue Group and developing core algorithms for COFCO Joycome\'s smart pig farms.',
-          about_p2: 'My work sits in agricultural computer vision, from field images to livestock barns: bringing crop–disease taxonomy into semantic segmentation, building compact vision–language models with retrieval-augmented agronomy knowledge, and taking vision models into production on cattle and pig farms. I am the first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026).',
-          about_highlights: '<span class="hl"><b>8</b> algorithm tasks</span><span class="hl"><b>5</b> production engines</span><span class="hl"><b>10,000+</b> annotated frames</span><span class="hl"><b>99%+</b> counting &amp; posture accuracy</span>',
-          about_note: '<strong>Open to opportunities:</strong> I am looking for algorithm engineering positions in agricultural computer vision and precision livestock farming. Please feel free to reach out at <a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>.',
+          about_p1: 'I\'m <strong>Erkun Zhang</strong> (张二坤), a master\'s student in Agronomy and Seed Industry at Henan Agricultural University. My supervisor is <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>, and I\'ll finish my degree in June 2027. Since March 2025 I\'ve been an algorithm engineer intern at Henan iFLYTEK, where I lead the algorithm team for Changchun Haoyue\'s smart cattle project and work on core algorithms for COFCO Joycome\'s smart pig farms.',
+          about_p2: 'My research is computer vision for crops. I\'m first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026), which uses the crop–disease taxonomy to keep similar-looking lesions on different crops apart; my thesis is a small vision–language model with retrieval-augmented agronomy knowledge. On the farm side I build the models that actually run in the barns: counting, posture, depth-camera weight estimation, and the dispatch platform behind them.',
+          about_highlights: '<span class="hl"><b>8</b> algorithm tasks</span><span class="hl"><b>5</b> production engines</span><span class="hl"><b>99%+</b> counting &amp; posture accuracy</span><span class="hl"><b>±4%</b> weight error</span>',
+          about_note: 'I\'m looking for algorithm engineering roles in agricultural computer vision or precision livestock farming. Email is the best way to reach me: <a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>.',
           btn_cv: 'Download my CV',
           cv_updated: 'Updated: December 2026 · Chinese PDF',
           news_title: 'News & Highlights',
@@ -426,16 +398,9 @@
           exp_cow_tech: '<span>YOLOv8L-seg</span><span>UNet + MLP</span><span>Active stereo depth</span><span>UWB</span><span>ONNX / T4</span><span>Dispatch platform</span>',
           gal_label: 'Selected output from the cattle project',
           gal_depth: '<b>Depth-based weight estimation.</b> Paired RGB, depth and cow-mask frames from the active stereo depth camera above the weigh station — the depth map is what the model sees.',
-          gal_weight_seg: '<b>Weight pre-filter.</b> YOLOv8L-seg isolates the cow at the weigh station before the depth model runs.',
-          gal_count: '<b>Fattening-barn counting.</b> YOLOv8L-seg instance masks on fisheye images from the rail inspection robot (4–5 head per pen view).',
-          gal_cowbarn: '<b>Cow-barn counting.</b> Fixed-camera fisheye frames with 47–60 head per view.',
-          gal_posture: '<b>Posture segmentation.</b> Standing / lying instance masks; validation mask mAP50 0.981.',
-          gal_feed: '<b>Residual-feed grading.</b> Whole-trough grading from gimbal images: none / little / medium / much.',
-          gal_uwb: '<b>UWB positioning.</b> Real-time ear-tag positions mapped to pens on the farm platform.',
           gal_platform: '<b>AI dispatch platform.</b> Engine registry, routing, release snapshots and task logs for 5 engines.',
-          gal_routing: '<b>Routing policies.</b> One entry API routed to counting, posture, feed and weight pipelines by barn and stop point.',
-          exp_cow_list: '<li><strong>Project &amp; on-site deployment:</strong> turned the farm\'s counting, feeding and individual-monitoring needs into 8 algorithm tasks and managed the team\'s work; defined camera heights and image-capture rules per task, coordinated with the farm, the UWB vendor, installation engineers and the platform front-end team; built 10,000+ annotated frames (cumulative).</li><li><strong>Counting &amp; posture engines:</strong> YOLOv8L-seg instance segmentation on fisheye images from the rail inspection robot and fixed cameras; counting and posture engines reach 99%+ accuracy in field operation (engine metric), and the posture model\'s validation mask mAP50 is 0.981.</li><li><strong>Residual-feed engine:</strong> grades the whole trough from gimbal images captured at the middle stop of each pen; field accuracy 95%+.</li><li><strong>Weight estimation:</strong> built the dataset with an active stereo depth camera and trained a segmentation-and-regression model to predict cattle weight; weight error ±4%.</li><li><strong>UWB–vision fusion:</strong> led UWB selection and fusion design; aligned UWB and camera time and coordinates, filtered candidate ear tags by pen, and linked them to the counting, posture and weight engines for individual identity; 95% accuracy in simulated-positioning validation on T4.</li><li><strong>AI dispatch platform (prototype, demo runtime):</strong> engine registry and versioning, routing by barn / robot / policy, execution-order orchestration, release snapshots and rollback, task logs and monitoring; manages 5 engines.</li>',
-          exp_cow_stats: '<span class="exp-stat"><b>10,000+</b> annotated frames</span><span class="exp-stat"><b>99%+</b> counting &amp; posture</span><span class="exp-stat"><b>95%+</b> residual feed</span><span class="exp-stat"><b>±4%</b> weight error</span><span class="exp-stat"><b>95%</b> UWB–vision ID</span>',
+          exp_cow_list: '<li><strong>Project &amp; on-site deployment:</strong> turned the farm\'s counting, feeding and individual-monitoring needs into 8 algorithm tasks and managed the team\'s work; defined camera heights and image-capture rules per task, coordinated with the farm, the UWB vendor, installation engineers and the platform front-end team.</li><li><strong>Counting &amp; posture engines:</strong> YOLOv8L-seg instance segmentation on fisheye images from the rail inspection robot and fixed cameras; counting and posture engines reach 99%+ accuracy in field operation (engine metric), and the posture model\'s validation mask mAP50 is 0.981.</li><li><strong>Residual-feed engine:</strong> grades the whole trough from gimbal images captured at the middle stop of each pen; field accuracy 95%+.</li><li><strong>Weight estimation:</strong> built the dataset with an active stereo depth camera and trained a segmentation-and-regression model to predict cattle weight; weight error ±4%.</li><li><strong>UWB–vision fusion:</strong> led UWB selection and fusion design; aligned UWB and camera time and coordinates, filtered candidate ear tags by pen, and linked them to the counting, posture and weight engines for individual identity; 95% accuracy in simulated-positioning validation on T4.</li><li><strong>AI dispatch platform (prototype, demo runtime):</strong> engine registry and versioning, routing by barn / robot / policy, execution-order orchestration, release snapshots and rollback, task logs and monitoring; manages 5 engines.</li>',
+          exp_cow_stats: '<span class="exp-stat"><b>99%+</b> counting &amp; posture</span><span class="exp-stat"><b>95%+</b> residual feed</span><span class="exp-stat"><b>±4%</b> weight error</span><span class="exp-stat"><b>95%</b> UWB–vision ID</span>',
           exp_pig_title: 'COFCO Joycome · Smart pig farms',
           exp_pig_tag: 'Core algorithm developer',
           exp_pig_lead: 'Core algorithm development for iFLYTEK\'s smart pig farming solution, which is deployed at scale by leading, mid-sized and smaller pig producers. COFCO Joycome\'s Changling base markets nearly one million pigs a year with PSY 29+, and one stockperson looks after nearly 800 piglets.',
@@ -483,10 +448,10 @@
           nav_awards: '荣誉',
           nav_friends: '友链',
           about_title: '个人简介',
-          about_p1: '你好，我是<strong>张二坤</strong>，河南农业大学农学院农艺与种业专业硕士研究生，导师是<a href="https://douagri.me/">豆根生副教授</a>。预计 2027 年 6 月毕业。自 2025 年 3 月起，我在河南讯飞人工智能科技有限公司担任算法工程师（实习），是长春皓月集团智慧养牛项目的算法组负责人，并负责中粮家佳康智慧养殖猪场的核心算法开发。',
-          about_p2: '我的工作围绕农业计算机视觉，从田间图像到养殖场：把作物—病害的分类层级关系引入语义分割，构建结合检索增强农事知识的轻量视觉语言模型，并把视觉模型落到牛场与猪场的生产环境里。我是 <strong>TaxoSeg</strong> 的第一作者（<i>Smart Agricultural Technology</i>，2026）。',
-          about_highlights: '<span class="hl"><b>8</b> 项算法任务</span><span class="hl"><b>5</b> 个算法引擎</span><span class="hl"><b>1 万余</b> 帧次标注</span><span class="hl"><b>99%+</b> 盘点与姿态准确率</span>',
-          about_note: '<strong>求职中：</strong>正在寻找农业计算机视觉与精准养殖方向的算法工程岗位，欢迎邮件联系 <a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>。',
+          about_p1: '我叫张二坤，河南农业大学农学院农艺与种业专业硕士生，导师是<a href="https://douagri.me/">豆根生副教授</a>，2027 年 6 月毕业。2025 年 3 月起在河南讯飞做算法工程师实习：带长春皓月集团智慧养牛项目的算法组，同时负责中粮家佳康智慧养殖猪场的核心算法。',
+          about_p2: '研究方向是作物计算机视觉。一作论文 <strong>TaxoSeg</strong>（<i>Smart Agricultural Technology</i>，2026）把作物—病害的分类层级引入分割模型，避免把不同作物上的相似病斑认混；硕士课题是轻量视觉语言模型加 RAG 农事知识库。实习中做的是真正跑在牛场和猪场里的模型：盘点、姿态、深度相机估重，还有调度这些引擎的中台。',
+          about_highlights: '<span class="hl"><b>8</b> 项算法任务</span><span class="hl"><b>5</b> 个算法引擎</span><span class="hl"><b>99%+</b> 盘点与姿态准确率</span><span class="hl"><b>±4%</b> 估重误差</span>',
+          about_note: '在找农业计算机视觉或精准养殖方向的算法工程岗位，邮件联系：<a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>。',
           btn_cv: '下载简历',
           cv_updated: '2026 年 12 月更新 · 中文 PDF',
           news_title: '动态与亮点',
@@ -505,16 +470,9 @@
           exp_cow_tech: '<span>YOLOv8L-seg</span><span>UNet + MLP</span><span>主动双目深度相机</span><span>UWB</span><span>ONNX / T4</span><span>调度中台</span>',
           gal_label: '牛场项目代表性成果',
           gal_depth: '<b>深度相机估重。</b>称重台上方主动双目深度相机同步采集的 RGB、深度与牛体掩膜——深度图是模型输入。',
-          gal_weight_seg: '<b>估重前置分割。</b>YOLOv8L-seg 在估重前先定位并分割牛只。',
-          gal_count: '<b>育肥舍盘点。</b>轨道巡检机器人鱼眼图上的 YOLOv8L-seg 实例掩膜（单栏 4–5 头）。',
-          gal_cowbarn: '<b>母牛舍盘点。</b>固定机位鱼眼图，单帧 47–60 头。',
-          gal_posture: '<b>姿态分割。</b>站立 / 趴卧实例掩膜；验证集掩膜 mAP50 0.981。',
-          gal_feed: '<b>余料分级。</b>云台图整槽分级：无料 / 少量料 / 中量料 / 大量料。',
-          gal_uwb: '<b>UWB 定位。</b>实时耳标位置按栏位映射到牛场平台。',
           gal_platform: '<b>AI 调度中台。</b>5 个引擎的注册、路由、发布快照与任务日志。',
-          gal_routing: '<b>路由策略。</b>一个入口 API，按牛舍与停靠点位把请求路由到盘点、姿态、余料与估重链路。',
-          exp_cow_list: '<li><strong>项目统筹与现场部署：</strong>将牧场盘点、饲喂与个体监测需求拆为 8 项算法任务并管理算法组分工；按算法需求确定相机安装高度与采图规范，与牧场、UWB 厂商、交付安装人员及平台前端团队对齐接口与字段；累计构建 1 万余帧次标注数据。</li><li><strong>盘点与姿态引擎：</strong>用 YOLOv8L-seg 对轨道巡检机器人鱼眼图与固定机位图像做牛只实例分割；盘点引擎与姿态引擎现场准确率 99%+（引擎口径），姿态模型验证集掩膜 mAP50 为 0.981。</li><li><strong>余料引擎：</strong>取每栏中间停靠点的云台图对整槽余料分级；现场准确率 95%+。</li><li><strong>估重模型：</strong>用主动双目深度相机采集并构建数据集，基于深度学习完成牛只分割与体重预测；体重误差 ±4%。</li><li><strong>UWB 与视觉融合：</strong>负责 UWB 选型调研与融合方案；对齐 UWB 与相机的时间、坐标，按栏位筛选候选耳号，并与盘点、姿态、估重引擎对接匹配个体身份；在 T4 上以模拟定位验证，识别准确率 95%。</li><li><strong>AI 调度中台（原型，演示运行时）：</strong>引擎注册与版本管理、按牛舍 / 机器人 / 策略的路由与执行顺序编排、发布快照与回滚、任务日志与运行监控；纳管 5 个引擎。</li>',
-          exp_cow_stats: '<span class="exp-stat"><b>1 万余</b> 帧次标注</span><span class="exp-stat"><b>99%+</b> 盘点与姿态</span><span class="exp-stat"><b>95%+</b> 余料</span><span class="exp-stat"><b>±4%</b> 估重误差</span><span class="exp-stat"><b>95%</b> UWB 与视觉个体识别</span>',
+          exp_cow_list: '<li><strong>项目统筹与现场部署：</strong>将牧场盘点、饲喂与个体监测需求拆为 8 项算法任务并管理算法组分工；按算法需求确定相机安装高度与采图规范，与牧场、UWB 厂商、交付安装人员及平台前端团队对齐接口与字段。</li><li><strong>盘点与姿态引擎：</strong>用 YOLOv8L-seg 对轨道巡检机器人鱼眼图与固定机位图像做牛只实例分割；盘点引擎与姿态引擎现场准确率 99%+（引擎口径），姿态模型验证集掩膜 mAP50 为 0.981。</li><li><strong>余料引擎：</strong>取每栏中间停靠点的云台图对整槽余料分级；现场准确率 95%+。</li><li><strong>估重模型：</strong>用主动双目深度相机采集并构建数据集，基于深度学习完成牛只分割与体重预测；体重误差 ±4%。</li><li><strong>UWB 与视觉融合：</strong>负责 UWB 选型调研与融合方案；对齐 UWB 与相机的时间、坐标，按栏位筛选候选耳号，并与盘点、姿态、估重引擎对接匹配个体身份；在 T4 上以模拟定位验证，识别准确率 95%。</li><li><strong>AI 调度中台（原型，演示运行时）：</strong>引擎注册与版本管理、按牛舍 / 机器人 / 策略的路由与执行顺序编排、发布快照与回滚、任务日志与运行监控；纳管 5 个引擎。</li>',
+          exp_cow_stats: '<span class="exp-stat"><b>99%+</b> 盘点与姿态</span><span class="exp-stat"><b>95%+</b> 余料</span><span class="exp-stat"><b>±4%</b> 估重误差</span><span class="exp-stat"><b>95%</b> UWB 与视觉个体识别</span>',
           exp_pig_title: '中粮家佳康 · 智慧养殖猪场',
           exp_pig_tag: '核心算法开发',
           exp_pig_lead: '所属讯飞智慧养殖方案已在头部、腰部及底部猪企规模化部署；中粮家佳康长岭基地年出栏近百万头，PSY 稳定 29+，1 名饲养员管护近 800 头仔猪。',
