@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Erkun Zhang (张二坤) - Homepage</title>
+
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Erkun Zhang (张二坤) is a master's student at Henan Agricultural University working on agricultural computer vision: crop disease segmentation, compact vision-language models, and smart livestock farming.">
+  <meta name="keywords" content="Erkun Zhang, 张二坤, agricultural computer vision, crop disease segmentation, TaxoSeg, vision-language model, retrieval-augmented generation, smart livestock, Henan Agricultural University">
+
+  <!-- Social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Erkun Zhang (张二坤) - Homepage">
+  <meta property="og:description" content="Agricultural computer vision at Henan Agricultural University: crop disease segmentation (TaxoSeg), compact vision-language models, and smart livestock farming.">
+  <meta property="og:url" content="https://kirito590306.github.io/">
+  <meta property="og:image" content="https://kirito590306.github.io/assets/img/avatar.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Apply the saved theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+
+  <!-- Icons (Font Awesome Free via cdnjs) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="assets/css/theme-luka.css">
+</head>
+
+<body class="theme-luka">
+
+  <!-- Top Navigation Bar -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="./">Home</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="assets/cv/Erkun_Zhang_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+    <!-- Sidebar / Header -->
+    <header class="sidebar">
+      <div class="profile-card">
+        <a class="image avatar"><img src="assets/img/avatar.jpg" alt="Portrait of Erkun Zhang" width="200" height="200"></a>
+
+        <h1 class="site-name">Erkun Zhang</h1>
+        <p class="site-name-cn">张二坤</p>
+
+        <p class="site-tagline">
+          <span>M.S. Student</span>
+          <span>Henan Agricultural University</span>
+          <span>Agricultural Computer Vision</span>
+        </p>
+
+        <div class="social-icons">
+          <a href="mailto:kirito590306@gmail.com" title="Email" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="https://github.com/kirito590306" title="GitHub" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://douagri.me/" title="Dou Group" aria-label="Dou Group">
+            <i class="fa-solid fa-users"></i>
+          </a>
+          <a href="assets/cv/Erkun_Zhang_CV.pdf" title="CV" aria-label="CV">
+            <i class="fa-solid fa-file-lines"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Section nav: each link must match the id of a .section below -->
+      <nav class="side-nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#friends">Friends</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <section class="content">
+
+      <!-- About Me -->
+      <div class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-body">
+          <p>Hi, I am <strong>Erkun Zhang</strong> (张二坤), a master's student in Agronomy and Seed Industry at the College of Agronomy, Henan Agricultural University, supervised by <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>. I expect to graduate in June 2027. Since March 2025 I have also been an algorithm engineer intern at Henan iFLYTEK, where I serve as algorithm team lead for the smart cattle project at Changchun Haoyue Group and develop core algorithms for COFCO Joycome's smart pig farms.</p>
+
+          <p>My research sits in agricultural computer vision: bringing crop&ndash;disease taxonomy into semantic segmentation for field images, and building compact vision&ndash;language models with retrieval-augmented agronomy knowledge for crop-health diagnosis. I am the first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026).</p>
+
+          <p class="opportunity-note"><strong>Open to opportunities:</strong> I am looking for algorithm engineering positions in agricultural computer vision and precision livestock farming. Please feel free to reach out at <a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>.</p>
+
+          <div class="cv-row">
+            <a class="btn-cv" href="assets/cv/Erkun_Zhang_CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> Download my CV</a>
+            <span class="cv-updated">Updated: December 2026 &middot; Chinese PDF</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="section-body">
+          <div class="exp-list">
+            <div class="experience-item">
+              <img src="assets/img/henau-seal.png" alt="Henan Agricultural University seal" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title">Henan Agricultural University</p>
+                <p class="exp-detail">M.S. in Agronomy and Seed Industry, College of Agronomy</p>
+                <p class="exp-detail"><em>Supervisor:</em> Assoc. Prof. Gensheng Dou</p>
+                <p class="exp-period">2024.09 – 2027.06 (expected)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience -->
+      <div class="section" id="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="section-body">
+          <div class="exp-list">
+            <div class="experience-item">
+              <img src="assets/img/iflytek-mark.svg" alt="iFLYTEK" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title">iFLYTEK (Henan) &middot; Algorithm Engineer Intern</p>
+                <p class="exp-detail">Algorithm team lead, smart cattle project, Changchun Haoyue Group</p>
+                <p class="exp-detail">Core algorithm development, smart pig farms, COFCO Joycome</p>
+                <p class="exp-period">2025.03 – Present</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div class="section" id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="section-body">
+          <div class="project-grid">
+
+            <div class="project-card featured">
+              <div class="project-head">
+                <a class="project-title" href="https://github.com/kirito590306/TaxoSeg">TaxoSeg &mdash; Taxonomy-aware crop disease segmentation</a>
+                <a class="star-chip" href="https://github.com/kirito590306/TaxoSeg" target="_blank" rel="noopener" data-repo="kirito590306/TaxoSeg" title="GitHub repository" aria-label="TaxoSeg on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+              </div>
+              <img class="project-figure" src="assets/img/taxoseg-result.webp" alt="A field wheat leaf with a lesion region outlined by TaxoSeg" width="1200" height="619">
+              <p class="project-desc">Similar symptoms can appear on different crops, so a model may locate a lesion yet name the wrong crop&ndash;disease pair. TaxoSeg brings crop context and symptom descriptions into a CLIP-based segmentation model as structured semantic prototypes. On the 115-class PlantSeg115 it reaches 48.48% mIoU, 10.40 points above the same-backbone FC-CLIP (38.08%); transferred directly to 1,762 self-collected wheat field images (WheatField-Seg), it reaches 67.77% mIoU zero-shot (+15.81 points). First author, <i>Smart Agricultural Technology</i> 2026.</p>
+            </div>
+
+            <div class="project-card">
+              <div class="project-head">
+                <a class="project-title" href="https://douagri.me/research-en.html#vlm">Agricultural VLM and RAG knowledge assistant</a>
+              </div>
+              <p class="project-desc">My master's topic. A 4-bit QLoRA-tuned Qwen3.5-0.8B recognizes crop-health categories and runs on a 4 GB laptop GPU. Around it I built ADF-Syn242 (58 crops, 242 classes, 379,194 images curated from 9 sources and deduplicated by source image) and an agronomy knowledge base in Chinese and English, where BM25 retrieval returns quoted evidence with source page.</p>
+            </div>
+
+            <div class="project-card">
+              <div class="project-head">
+                <span class="project-title project-title-static">Smart livestock vision at iFLYTEK</span>
+              </div>
+              <p class="project-desc">As algorithm team lead for the smart cattle project at Changchun Haoyue Group, I worked from on-site data collection and camera/UWB deployment through counting, residual-feed grading, posture and weight-estimation engines, and UWB&ndash;vision fusion for individual identification. On COFCO Joycome's smart pig farms I worked on counting and posture segmentation, residual-feed recognition feeding the smart feeding system, video-based respiration counting, and OM model deployment on Huawei Ascend NPUs.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Publications -->
+      <div class="section" id="publications">
+        <h2 class="section-title">Publications</h2>
+        <div class="section-body">
+          <div class="publications">
+            <ol class="bibliography">
+
+              <li>
+                <div class="pub-content">
+                  <div class="title">TaxoSeg: Taxonomy-aware crop disease segmentation via structured semantic prototypes</div>
+                  <div class="author"><strong>Erkun Zhang</strong>, Jiaxin Cheng, Zhenghao Zhang, Kaiyuan Wang, Zhiyong Ding, Yuanyuan Liu, Jianwei Tang, Gensheng Dou, Zhen Chen</div>
+                  <div class="links">
+                    <span class="venue-badge">Smart Agricultural Technology · 2026</span>
+                    <a href="https://doi.org/10.1016/j.atech.2026.102611"><i class="fa-solid fa-file-lines"></i>Paper</a>
+                    <a href="https://github.com/kirito590306/TaxoSeg"><i class="fa-solid fa-code"></i>Code</a>
+                    <a href="assets/TaxoSeg.bib"><i class="fa-solid fa-quote-right"></i>BibTeX</a>
+                    <a href="https://douagri.me/research-en.html#seg"><i class="fa-solid fa-globe"></i>Project</a>
+                  </div>
+                </div>
+              </li>
+
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Awards -->
+      <div class="section" id="awards">
+        <h2 class="section-title">Awards</h2>
+        <div class="section-body">
+          <div class="awards-grid">
+            <div class="award-item">
+              <span class="award-icon">🏅</span>
+              <div class="award-text"><strong>Best Poster Award, <a href="https://douagri.me/news-conference-2026-en.html">6th Plant Disease &amp; Pest Remote Sensing Conference</a> (2026)</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Friends -->
+      <div class="section" id="friends">
+        <h2 class="section-title">Friends</h2>
+        <div class="section-body">
+          <div class="friend-grid">
+            <a class="friend-card" href="https://gabriel-qin.github.io/" target="_blank" rel="noopener">
+              <span class="friend-avatar" aria-hidden="true">ZQ</span>
+              <span class="friend-text">
+                <span class="friend-name">Zhaohui (Gabriel) Qin</span>
+                <span class="friend-desc">AI for molecular biology &amp; protein design</span>
+              </span>
+              <i class="fa-solid fa-arrow-up-right-from-square friend-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2026 Erkun Zhang. All rights reserved.
+        <br>
+        <span class="template-credit"><a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a> by <a href="https://wzsyyh.github.io/">Yuheng Yang</a></span>
+      </p>
+    </footer>
+  </div>
+
+  <script src="assets/js/scale.fix.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script>
+    (function() {
+      // Intersection Observer for fade-in animations
+      const sections = document.querySelectorAll('.section');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+
+        sections.forEach(function(el) {
+          observer.observe(el);
+        });
+      } else {
+        sections.forEach(function(el) {
+          el.classList.add('visible');
+        });
+      }
+
+      // Sidebar nav: highlight the section currently being read
+      const navLinks = Array.from(document.querySelectorAll('.side-nav a'));
+      const navTargets = navLinks.map((a) => document.querySelector(a.getAttribute('href')));
+      let ticking = false;
+
+      function updateActiveNav() {
+        ticking = false;
+        let current = 0;
+        navTargets.forEach((el, i) => {
+          if (el && el.getBoundingClientRect().top <= 140) current = i;
+        });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+          current = navTargets.length - 1;
+        }
+        navLinks.forEach((a, i) => a.classList.toggle('active', i === current));
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateActiveNav);
+        }
+      }, { passive: true });
+      updateActiveNav();
+
+      // GitHub star counts; the chip stays a plain GitHub link if the lookup fails
+      document.querySelectorAll('.star-chip[data-repo]').forEach((chip) => {
+        const key = 'stars:' + chip.dataset.repo;
+
+        function show(value) {
+          chip.querySelector('.star-num').textContent = value;
+          chip.querySelector('.star-count').hidden = false;
+        }
+
+        let cached = null;
+        try { cached = sessionStorage.getItem(key); } catch (e) {}
+        if (cached) {
+          show(cached);
+          return;
+        }
+
+        fetch('https://img.shields.io/github/stars/' + chip.dataset.repo + '.json')
+          .then((res) => res.ok ? res.json() : Promise.reject())
+          .then((data) => {
+            if (!/^[\d.]+k?$/i.test(data.value)) return;
+            show(data.value);
+            try { sessionStorage.setItem(key, data.value); } catch (e) {}
+          })
+          .catch(() => {});
+      });
+    })();
+  </script>
+
+</body>
+
+</html>

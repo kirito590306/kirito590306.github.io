@@ -1,0 +1,30 @@
+# Erkun Zhang — Academic Homepage
+
+Personal academic homepage of Erkun Zhang (张二坤), built from the
+[Luka Homepage Template](https://github.com/wzsyyh/luka-homepage-template) by Yuheng Yang (MIT License).
+
+Live site: https://kirito590306.github.io/
+
+## Structure
+
+```text
+.
+├── index.html                    # the homepage (single page)
+├── assets
+│   ├── css/theme-luka.css        # template styles + personal additions at the end
+│   ├── cv/Erkun_Zhang_CV.pdf     # Chinese resume PDF (linked from the CV buttons)
+│   ├── img/                      # avatar, HENAU seal, TaxoSeg figure, favicon
+│   ├── js/                       # theme toggle, mobile viewport fix
+│   └── TaxoSeg.bib               # BibTeX for the TaxoSeg paper
+└── LICENSE.md                    # MIT License of the template
+```
+
+## Editing
+
+- Content lives in `index.html`; colors, fonts and spacing are CSS variables at the top of `assets/css/theme-luka.css`.
+- The Friends section is `#friends` in `index.html`; the card styles are at the bottom of `theme-luka.css`.
+- Replace `assets/cv/Erkun_Zhang_CV.pdf` and the avatar to update the CV and photo.
+
+## Deploy
+
+GitHub Pages, branch `main`, folder `/ (root)`. No build step.
