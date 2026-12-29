@@ -1398,3 +1398,317 @@ body.theme-luka .hl b {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ============================================
+   Visual refresh — aligned with the Gabriel-Qin reference
+   (warmer paper, left-aligned sidebar, pill links, dash nav)
+   ============================================ */
+
+:root {
+  --luka-bg: #FAF8F5;
+  --luka-surface: #FFFFFF;
+  --luka-text: #3A3531;
+  --luka-heading: #221E1C;
+  --luka-secondary: #6B625B;
+  --luka-accent: #B4533C;
+  --luka-accent-text: #A24A35;
+  --luka-accent-soft: rgba(180, 83, 60, 0.09);
+  --luka-hairline: #E6DFD6;
+  --luka-border: rgba(180, 83, 60, 0.25);
+  --luka-card-shadow: rgba(34, 30, 28, 0.10);
+  --luka-font-serif: "Newsreader", "Noto Serif SC", "Songti SC", Georgia, serif;
+  --luka-font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --luka-bg: #141210;
+    --luka-surface: #1C1917;
+    --luka-text: #D9D3CB;
+    --luka-heading: #EDE8E1;
+    --luka-secondary: #A3998E;
+    --luka-accent: #E07A5F;
+    --luka-accent-text: #E07A5F;
+    --luka-accent-soft: rgba(224, 122, 95, 0.12);
+    --luka-hairline: #2E2925;
+    --luka-border: rgba(224, 122, 95, 0.28);
+    --luka-card-shadow: rgba(0, 0, 0, 0.5);
+  }
+}
+
+[data-theme="dark"] {
+  --luka-bg: #141210;
+  --luka-surface: #1C1917;
+  --luka-text: #D9D3CB;
+  --luka-heading: #EDE8E1;
+  --luka-secondary: #A3998E;
+  --luka-accent: #E07A5F;
+  --luka-accent-text: #E07A5F;
+  --luka-accent-soft: rgba(224, 122, 95, 0.12);
+  --luka-hairline: #2E2925;
+  --luka-border: rgba(224, 122, 95, 0.28);
+  --luka-card-shadow: rgba(0, 0, 0, 0.5);
+}
+
+html[lang="zh-CN"] body.theme-luka {
+  --luka-font-sans: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --luka-font-serif: "Newsreader", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+}
+
+/* Body copy: slightly smaller, calmer */
+body.theme-luka {
+  font-size: 15.5px;
+}
+
+/* --- Top bar: serif name + bordered pills --- */
+body.theme-luka .nav-left a {
+  font-family: var(--luka-font-serif);
+  font-weight: 500;
+  font-size: 19px;
+  letter-spacing: -0.01em;
+}
+
+body.theme-luka .nav-right {
+  gap: 8px;
+}
+
+body.theme-luka .nav-right .nav-link,
+body.theme-luka .nav-right .theme-toggle {
+  border: 1px solid var(--luka-hairline);
+  background: var(--luka-surface);
+  border-radius: 8px;
+  height: 34px;
+  min-width: 34px;
+  padding: 0 12px;
+  font-size: 13px;
+  color: var(--luka-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.theme-luka .nav-right .theme-toggle {
+  padding: 0;
+  width: 34px;
+  font-size: 14px;
+}
+
+body.theme-luka .nav-right .nav-link:hover,
+body.theme-luka .nav-right .theme-toggle:hover {
+  color: var(--luka-accent-text);
+  border-color: var(--luka-border);
+  background: var(--luka-surface);
+}
+
+/* --- Sidebar: left aligned like the reference --- */
+body.theme-luka .sidebar {
+  text-align: left;
+  padding-left: 8px;
+  --sidebar-squeeze: clamp(0px, 915px - 100vh, 170px);
+}
+
+body.theme-luka .profile-card {
+  padding: 0;
+}
+
+body.theme-luka .image.avatar {
+  margin: 0 0 calc(20px - var(--sidebar-squeeze) * 0.05) 0;
+}
+
+body.theme-luka .image.avatar img {
+  width: calc(150px - var(--sidebar-squeeze) * 0.35);
+  height: calc(188px - var(--sidebar-squeeze) * 0.44);
+  border-radius: 14px;
+  margin: 0;
+  object-fit: cover;
+  object-position: top center;
+  box-shadow: 0 0 0 1px var(--luka-hairline), 0 6px 18px var(--luka-card-shadow);
+}
+
+body.theme-luka .site-name {
+  font-size: 27px;
+  letter-spacing: -0.015em;
+}
+
+body.theme-luka .site-name-cn {
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  margin: 4px 0 0;
+}
+
+body.theme-luka .site-tagline {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 10px 0 18px;
+}
+
+/* --- Pill link list replacing round social icons --- */
+body.theme-luka .social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+body.theme-luka .social-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--luka-hairline);
+  border-radius: 8px;
+  background: var(--luka-surface);
+  color: var(--luka-secondary);
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+body.theme-luka .social-links a:hover {
+  color: var(--luka-accent-text);
+  border-color: var(--luka-border);
+}
+
+body.theme-luka .social-links .sl-ico {
+  font-size: 13px;
+  width: 16px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+body.theme-luka .social-links .sl-label {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+body.theme-luka .social-links .sl-hint {
+  font-size: 11px;
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+/* --- Side nav: dash marker, no background fill --- */
+body.theme-luka .side-nav {
+  width: auto;
+  margin: calc(24px - var(--sidebar-squeeze) * 0.08) 0 0;
+  padding-top: calc(18px - var(--sidebar-squeeze) * 0.06);
+  border-top: 1px solid var(--luka-hairline);
+  gap: 0;
+}
+
+body.theme-luka .side-nav a {
+  position: relative;
+  padding: 4px 0 4px 0;
+  border-radius: 0;
+  font-size: 13.5px;
+  color: var(--luka-secondary);
+  transition: color 0.18s ease, padding-left 0.18s ease;
+}
+
+body.theme-luka .side-nav a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 0;
+  height: 1.5px;
+  background: var(--luka-accent-text);
+  transform: translateY(-50%);
+  transition: width 0.2s ease;
+}
+
+body.theme-luka .side-nav a:hover {
+  color: var(--luka-heading);
+}
+
+body.theme-luka .side-nav a.active {
+  color: var(--luka-accent-text);
+  background: none;
+  font-weight: 500;
+  padding-left: 16px;
+}
+
+body.theme-luka .side-nav a.active::before {
+  width: 10px;
+}
+
+/* --- Section titles: lighter hairline, serif --- */
+body.theme-luka .section-title {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--luka-hairline);
+}
+
+/* --- Friend card / news / exp cards: flatter, hairline borders --- */
+body.theme-luka .news-card,
+body.theme-luka .exp-role,
+body.theme-luka .project-card {
+  background: var(--luka-surface);
+  border: 1px solid var(--luka-hairline);
+  border-radius: 12px;
+}
+
+body.theme-luka .project-card:hover {
+  transform: translateY(-1px);
+  border-color: var(--luka-border);
+  box-shadow: 0 8px 24px -14px var(--luka-card-shadow);
+}
+
+body.theme-luka .friend-card,
+body.theme-luka .section-body a.friend-card {
+  border-radius: 12px;
+}
+
+@media (max-width: 1180px) {
+  body.theme-luka .sidebar {
+    padding-left: 0;
+    text-align: center;
+  }
+  body.theme-luka .image.avatar {
+    margin: 0 auto 16px;
+  }
+  body.theme-luka .image.avatar img {
+    margin: 0 auto;
+  }
+  body.theme-luka .social-links {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+  body.theme-luka .side-nav {
+    display: none;
+  }
+}
+
+/* Sidebar fit after the left-aligned refresh: start shrinking earlier and
+   scale the pill list / avatar with the same --sidebar-squeeze variable. */
+@media (min-width: 1181px) {
+  body.theme-luka .sidebar {
+    --sidebar-squeeze: clamp(0px, 1020px - 100vh, 170px);
+    padding-top: calc(52px - var(--sidebar-squeeze) * 0.2);
+  }
+  body.theme-luka .image.avatar {
+    margin-bottom: calc(20px - var(--sidebar-squeeze) * 0.07);
+  }
+  body.theme-luka .image.avatar img {
+    width: calc(150px - var(--sidebar-squeeze) * 0.25);
+    height: calc(188px - var(--sidebar-squeeze) * 0.32);
+  }
+  body.theme-luka .site-tagline {
+    margin: calc(10px - var(--sidebar-squeeze) * 0.02) 0 calc(18px - var(--sidebar-squeeze) * 0.05);
+  }
+  body.theme-luka .social-links {
+    gap: calc(8px - var(--sidebar-squeeze) * 0.02);
+  }
+  body.theme-luka .social-links a {
+    height: calc(36px - var(--sidebar-squeeze) * 0.03);
+  }
+  body.theme-luka .side-nav {
+    margin-top: calc(24px - var(--sidebar-squeeze) * 0.08);
+    padding-top: calc(18px - var(--sidebar-squeeze) * 0.06);
+  }
+}

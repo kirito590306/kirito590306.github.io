@@ -37,7 +37,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Icons (Font Awesome Free via cdnjs) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -67,29 +67,36 @@
     <!-- Sidebar / Header -->
     <header class="sidebar">
       <div class="profile-card">
-        <a class="image avatar"><img src="assets/img/avatar.jpg" alt="Portrait of Erkun Zhang" width="200" height="200"></a>
+        <a class="image avatar"><img src="assets/img/avatar.jpg" alt="Portrait of Erkun Zhang" width="640" height="800"></a>
 
         <h1 class="site-name" data-i18n="name">Erkun Zhang</h1>
         <p class="site-name-cn" data-i18n="name_cn">张二坤</p>
 
         <p class="site-tagline">
-          <span data-i18n="tagline_1">M.S. Student</span>
-          <span data-i18n="tagline_2">Henan Agricultural University</span>
-          <span data-i18n="tagline_3">Computer Vision &middot; Smart Livestock</span>
+          <span data-i18n="tagline_1">M.S. Student, Henan Agricultural University</span>
+          <span data-i18n="tagline_2">Computer Vision &middot; Smart Livestock</span>
         </p>
 
-        <div class="social-icons">
+        <div class="social-links">
           <a href="mailto:kirito590306@gmail.com" title="Email" aria-label="Email">
-            <i class="fa-solid fa-envelope"></i>
+            <span class="sl-ico"><i class="fa-solid fa-envelope"></i></span>
+            <span class="sl-label" data-i18n="sl_email">Email</span>
+            <span class="sl-hint" aria-hidden="true">&#8599;</span>
           </a>
           <a href="https://github.com/kirito590306" title="GitHub" aria-label="GitHub">
-            <i class="fa-brands fa-github"></i>
+            <span class="sl-ico"><i class="fa-brands fa-github"></i></span>
+            <span class="sl-label">GitHub</span>
+            <span class="sl-hint" aria-hidden="true">&#8599;</span>
           </a>
           <a href="https://douagri.me/" title="Dou Group" aria-label="Dou Group">
-            <i class="fa-solid fa-users"></i>
+            <span class="sl-ico"><i class="fa-solid fa-users"></i></span>
+            <span class="sl-label">Dou Group</span>
+            <span class="sl-hint" aria-hidden="true">&#8599;</span>
           </a>
           <a href="assets/cv/Erkun_Zhang_CV.pdf" title="CV" aria-label="CV">
-            <i class="fa-solid fa-file-lines"></i>
+            <span class="sl-ico"><i class="fa-solid fa-file-lines"></i></span>
+            <span class="sl-label" data-i18n="sl_cv">CV</span>
+            <span class="sl-hint" aria-hidden="true">&#8599;</span>
           </a>
         </div>
       </div>
@@ -98,10 +105,10 @@
       <nav class="side-nav" aria-label="Sections">
         <a href="#about" data-i18n="nav_about">About</a>
         <a href="#news" data-i18n="nav_news">News</a>
-        <a href="#experience" data-i18n="nav_experience">Experience</a>
         <a href="#research" data-i18n="nav_research">Research</a>
         <a href="#publications" data-i18n="nav_publications">Publications</a>
         <a href="#education" data-i18n="nav_education">Education</a>
+        <a href="#experience" data-i18n="nav_experience">Experience</a>
         <a href="#awards" data-i18n="nav_awards">Awards</a>
         <a href="#friends" data-i18n="nav_friends">Friends</a>
       </nav>
@@ -114,13 +121,13 @@
       <div class="section" id="about">
         <h2 class="section-title" data-i18n="about_title">About Me</h2>
         <div class="section-body">
-          <p data-i18n-html="about_p1">I'm <strong>Erkun Zhang</strong> (张二坤), a master's student in Agronomy and Seed Industry at Henan Agricultural University. My supervisor is <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>, and I'll finish my degree in June 2027. Since March 2025 I've been an algorithm engineer intern at Henan iFLYTEK, where I lead the algorithm team for Changchun Haoyue's smart cattle project and work on core algorithms for COFCO Joycome's smart pig farms.</p>
+          <p data-i18n-html="about_p1">I am <strong>Erkun Zhang</strong> (张二坤), a master's student in Agronomy and Seed Industry at Henan Agricultural University, supervised by <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>. I expect to graduate in June 2027. Since March 2025 I have been an algorithm engineer intern at Henan iFLYTEK, where I lead the algorithm team for the smart cattle project at Changchun Haoyue Group and develop core algorithms for COFCO Joycome's smart pig farms.</p>
 
-          <p data-i18n-html="about_p2">My research is computer vision for crops. I'm first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026), which uses the crop&ndash;disease taxonomy to keep similar-looking lesions on different crops apart; my thesis is a small vision&ndash;language model with retrieval-augmented agronomy knowledge. On the farm side I build the models that actually run in the barns: counting, posture, depth-camera weight estimation, and the dispatch platform behind them.</p>
+          <p data-i18n-html="about_p2">My main strength is engineering. On the cattle project I defined 8 algorithm tasks and took them from on-site data collection and camera/UWB deployment to five production engines and an AI dispatch platform. My research is in agricultural computer vision: first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026) and a compact vision&ndash;language model with retrieval-augmented agronomy knowledge for my thesis.</p>
 
           <div class="hl-band" data-i18n-html="about_highlights"><span class="hl"><b>8</b> algorithm tasks</span><span class="hl"><b>5</b> production engines</span><span class="hl"><b>99%+</b> counting &amp; posture accuracy</span><span class="hl"><b>&plusmn;4%</b> weight error</span></div>
 
-          <p class="opportunity-note" data-i18n-html="about_note">I'm looking for algorithm engineering roles in agricultural computer vision or precision livestock farming. Email is the best way to reach me: <a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>.</p>
+          <p class="opportunity-note" data-i18n-html="about_note"><strong>Open to opportunities:</strong> I am looking for algorithm engineering positions in agricultural computer vision and precision livestock farming. Please feel free to reach out by <a href="mailto:kirito590306@gmail.com">email</a>.</p>
 
           <div class="cv-row">
             <a class="btn-cv" href="assets/cv/Erkun_Zhang_CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="btn_cv">Download my CV</span></a>
@@ -136,7 +143,7 @@
           <div class="news-card">
             <div class="news-item">
               <span class="news-date">2026.12</span>
-              <span class="news-text" data-i18n-html="news_0">Counting, posture, residual-feed and weight-estimation engines deployed at Changchun Haoyue's smart cattle farm; the AI dispatch platform prototype now manages 5 engines.</span>
+              <span class="news-text" data-i18n-html="news_0">Counting, posture, residual-feed and weight-estimation engines deployed at Changchun Haoyue's smart cattle farm; the AI dispatch platform now manages 5 engines.</span>
             </div>
             <div class="news-item">
               <span class="news-date">2026.11</span>
@@ -188,7 +195,7 @@
                 <li><strong>Residual-feed engine:</strong> grades the whole trough from gimbal images captured at the middle stop of each pen; field accuracy 95%+.</li>
                 <li><strong>Weight estimation:</strong> built the dataset with an active stereo depth camera and trained a segmentation-and-regression model to predict cattle weight; weight error &plusmn;4%.</li>
                 <li><strong>UWB&ndash;vision fusion:</strong> led UWB selection and fusion design; aligned UWB and camera time and coordinates, filtered candidate ear tags by pen, and linked them to the counting, posture and weight engines for individual identity; 95% accuracy in simulated-positioning validation on T4.</li>
-                <li><strong>AI dispatch platform (prototype, demo runtime):</strong> engine registry and versioning, routing by barn / robot / policy, execution-order orchestration, release snapshots and rollback, task logs and monitoring; manages 5 engines.</li>
+                <li><strong>AI dispatch platform:</strong> engine registry and versioning, routing by barn / robot / policy, execution-order orchestration, release snapshots and rollback, task logs and monitoring; manages 5 engines.</li>
               </ul>
               <p class="exp-gallery-label" data-i18n="gal_label">Selected output from the cattle project</p>
               <div class="exp-gallery">
@@ -362,11 +369,12 @@
           meta_description: "Erkun Zhang (张二坤) is a master's student at Henan Agricultural University working on agricultural computer vision: crop disease segmentation, compact vision-language models, and smart livestock farming.",
           nav_name: 'Erkun Zhang',
           nav_cv: 'CV',
+          sl_email: 'Email',
+          sl_cv: 'CV',
           name: 'Erkun Zhang',
           name_cn: '张二坤',
-          tagline_1: 'M.S. Student',
-          tagline_2: 'Henan Agricultural University',
-          tagline_3: 'Computer Vision · Smart Livestock',
+          tagline_1: 'M.S. Student, Henan Agricultural University',
+          tagline_2: 'Computer Vision · Smart Livestock',
           nav_about: 'About',
           nav_news: 'News',
           nav_experience: 'Experience',
@@ -376,14 +384,14 @@
           nav_awards: 'Awards',
           nav_friends: 'Friends',
           about_title: 'About Me',
-          about_p1: 'I\'m <strong>Erkun Zhang</strong> (张二坤), a master\'s student in Agronomy and Seed Industry at Henan Agricultural University. My supervisor is <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>, and I\'ll finish my degree in June 2027. Since March 2025 I\'ve been an algorithm engineer intern at Henan iFLYTEK, where I lead the algorithm team for Changchun Haoyue\'s smart cattle project and work on core algorithms for COFCO Joycome\'s smart pig farms.',
-          about_p2: 'My research is computer vision for crops. I\'m first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026), which uses the crop–disease taxonomy to keep similar-looking lesions on different crops apart; my thesis is a small vision–language model with retrieval-augmented agronomy knowledge. On the farm side I build the models that actually run in the barns: counting, posture, depth-camera weight estimation, and the dispatch platform behind them.',
+          about_p1: 'I am <strong>Erkun Zhang</strong> (张二坤), a master\'s student in Agronomy and Seed Industry at Henan Agricultural University, supervised by <a href="https://douagri.me/">Assoc. Prof. Gensheng Dou</a>. I expect to graduate in June 2027. Since March 2025 I have been an algorithm engineer intern at Henan iFLYTEK, where I lead the algorithm team for the smart cattle project at Changchun Haoyue Group and develop core algorithms for COFCO Joycome\'s smart pig farms.',
+          about_p2: 'My main strength is engineering. On the cattle project I defined 8 algorithm tasks and took them from on-site data collection and camera/UWB deployment to five production engines and an AI dispatch platform. My research is in agricultural computer vision: first author of <strong>TaxoSeg</strong> (<i>Smart Agricultural Technology</i>, 2026) and a compact vision–language model with retrieval-augmented agronomy knowledge for my thesis.',
           about_highlights: '<span class="hl"><b>8</b> algorithm tasks</span><span class="hl"><b>5</b> production engines</span><span class="hl"><b>99%+</b> counting &amp; posture accuracy</span><span class="hl"><b>±4%</b> weight error</span>',
-          about_note: 'I\'m looking for algorithm engineering roles in agricultural computer vision or precision livestock farming. Email is the best way to reach me: <a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>.',
+          about_note: '<strong>Open to opportunities:</strong> I am looking for algorithm engineering positions in agricultural computer vision and precision livestock farming. Please feel free to reach out by <a href="mailto:kirito590306@gmail.com">email</a>.',
           btn_cv: 'Download my CV',
           cv_updated: 'Updated: December 2026 · Chinese PDF',
           news_title: 'News & Highlights',
-          news_0: 'Counting, posture, residual-feed and weight-estimation engines deployed at Changchun Haoyue\'s smart cattle farm; the AI dispatch platform prototype now manages 5 engines.',
+          news_0: 'Counting, posture, residual-feed and weight-estimation engines deployed at Changchun Haoyue\'s smart cattle farm; the AI dispatch platform now manages 5 engines.',
           news_1: 'Best Poster Award at the <a href="https://douagri.me/news-conference-2026-en.html">6th Plant Disease &amp; Pest Remote Sensing Conference</a> (Hangzhou) for the TaxoSeg poster.',
           news_2: 'First-author paper <strong>TaxoSeg</strong> published in <i>Smart Agricultural Technology</i> (<a href="https://doi.org/10.1016/j.atech.2026.102611">DOI</a>).',
           news_3: 'Joined iFLYTEK (Henan) as an algorithm engineer intern; algorithm team lead for the smart cattle project at Changchun Haoyue Group.',
@@ -399,7 +407,7 @@
           gal_label: 'Selected output from the cattle project',
           gal_depth: '<b>Depth-based weight estimation.</b> Paired RGB, depth and cow-mask frames from the active stereo depth camera above the weigh station — the depth map is what the model sees.',
           gal_platform: '<b>AI dispatch platform.</b> Engine registry, routing, release snapshots and task logs for 5 engines.',
-          exp_cow_list: '<li><strong>Project &amp; on-site deployment:</strong> turned the farm\'s counting, feeding and individual-monitoring needs into 8 algorithm tasks and managed the team\'s work; defined camera heights and image-capture rules per task, coordinated with the farm, the UWB vendor, installation engineers and the platform front-end team.</li><li><strong>Counting &amp; posture engines:</strong> YOLOv8L-seg instance segmentation on fisheye images from the rail inspection robot and fixed cameras; counting and posture engines reach 99%+ accuracy in field operation (engine metric), and the posture model\'s validation mask mAP50 is 0.981.</li><li><strong>Residual-feed engine:</strong> grades the whole trough from gimbal images captured at the middle stop of each pen; field accuracy 95%+.</li><li><strong>Weight estimation:</strong> built the dataset with an active stereo depth camera and trained a segmentation-and-regression model to predict cattle weight; weight error ±4%.</li><li><strong>UWB–vision fusion:</strong> led UWB selection and fusion design; aligned UWB and camera time and coordinates, filtered candidate ear tags by pen, and linked them to the counting, posture and weight engines for individual identity; 95% accuracy in simulated-positioning validation on T4.</li><li><strong>AI dispatch platform (prototype, demo runtime):</strong> engine registry and versioning, routing by barn / robot / policy, execution-order orchestration, release snapshots and rollback, task logs and monitoring; manages 5 engines.</li>',
+          exp_cow_list: '<li><strong>Project &amp; on-site deployment:</strong> turned the farm\'s counting, feeding and individual-monitoring needs into 8 algorithm tasks and managed the team\'s work; defined camera heights and image-capture rules per task, coordinated with the farm, the UWB vendor, installation engineers and the platform front-end team.</li><li><strong>Counting &amp; posture engines:</strong> YOLOv8L-seg instance segmentation on fisheye images from the rail inspection robot and fixed cameras; counting and posture engines reach 99%+ accuracy in field operation (engine metric), and the posture model\'s validation mask mAP50 is 0.981.</li><li><strong>Residual-feed engine:</strong> grades the whole trough from gimbal images captured at the middle stop of each pen; field accuracy 95%+.</li><li><strong>Weight estimation:</strong> built the dataset with an active stereo depth camera and trained a segmentation-and-regression model to predict cattle weight; weight error ±4%.</li><li><strong>UWB–vision fusion:</strong> led UWB selection and fusion design; aligned UWB and camera time and coordinates, filtered candidate ear tags by pen, and linked them to the counting, posture and weight engines for individual identity; 95% accuracy in simulated-positioning validation on T4.</li><li><strong>AI dispatch platform:</strong> engine registry and versioning, routing by barn / robot / policy, execution-order orchestration, release snapshots and rollback, task logs and monitoring; manages 5 engines.</li>',
           exp_cow_stats: '<span class="exp-stat"><b>99%+</b> counting &amp; posture</span><span class="exp-stat"><b>95%+</b> residual feed</span><span class="exp-stat"><b>±4%</b> weight error</span><span class="exp-stat"><b>95%</b> UWB–vision ID</span>',
           exp_pig_title: 'COFCO Joycome · Smart pig farms',
           exp_pig_tag: 'Core algorithm developer',
@@ -434,11 +442,12 @@
           meta_description: '张二坤，河南农业大学农学院硕士研究生，研究方向为农业计算机视觉：作物病害分割、轻量视觉语言模型与智慧养殖。',
           nav_name: '张二坤',
           nav_cv: '简历',
+          sl_email: '邮箱',
+          sl_cv: '简历',
           name: '张二坤',
           name_cn: 'Erkun Zhang',
-          tagline_1: '硕士研究生',
-          tagline_2: '河南农业大学',
-          tagline_3: '计算机视觉 · 智慧养殖',
+          tagline_1: '河南农业大学 硕士研究生',
+          tagline_2: '计算机视觉 · 智慧养殖',
           nav_about: '简介',
           nav_news: '动态',
           nav_experience: '实习经历',
@@ -448,14 +457,14 @@
           nav_awards: '荣誉',
           nav_friends: '友链',
           about_title: '个人简介',
-          about_p1: '我叫张二坤，河南农业大学农学院农艺与种业专业硕士生，导师是<a href="https://douagri.me/">豆根生副教授</a>，2027 年 6 月毕业。2025 年 3 月起在河南讯飞做算法工程师实习：带长春皓月集团智慧养牛项目的算法组，同时负责中粮家佳康智慧养殖猪场的核心算法。',
-          about_p2: '研究方向是作物计算机视觉。一作论文 <strong>TaxoSeg</strong>（<i>Smart Agricultural Technology</i>，2026）把作物—病害的分类层级引入分割模型，避免把不同作物上的相似病斑认混；硕士课题是轻量视觉语言模型加 RAG 农事知识库。实习中做的是真正跑在牛场和猪场里的模型：盘点、姿态、深度相机估重，还有调度这些引擎的中台。',
+          about_p1: '我叫<strong>张二坤</strong>，河南农业大学农学院农艺与种业专业硕士研究生，导师是<a href="https://douagri.me/">豆根生副教授</a>，预计 2027 年 6 月毕业。自 2025 年 3 月起在河南讯飞担任算法工程师（实习），负责长春皓月集团智慧养牛项目的算法组，并承担中粮家佳康智慧养殖猪场的核心算法开发。',
+          about_p2: '我的主要优势是工程化落地。在皓月项目中，我把牧场需求拆成 8 项算法任务，负责从现场取数、相机与 UWB 部署到 5 个算法引擎和 AI 调度中台的全流程。研究工作围绕农业计算机视觉，是 <strong>TaxoSeg</strong>（<i>Smart Agricultural Technology</i>，2026）的第一作者，硕士课题为轻量视觉语言模型结合 RAG 农事知识库。',
           about_highlights: '<span class="hl"><b>8</b> 项算法任务</span><span class="hl"><b>5</b> 个算法引擎</span><span class="hl"><b>99%+</b> 盘点与姿态准确率</span><span class="hl"><b>±4%</b> 估重误差</span>',
-          about_note: '在找农业计算机视觉或精准养殖方向的算法工程岗位，邮件联系：<a href="mailto:kirito590306@gmail.com">kirito590306@gmail.com</a>。',
+          about_note: '<strong>求职中：</strong>寻找农业计算机视觉与精准养殖方向的算法工程岗位，欢迎<a href="mailto:kirito590306@gmail.com">邮件联系</a>。',
           btn_cv: '下载简历',
           cv_updated: '2026 年 12 月更新 · 中文 PDF',
           news_title: '动态与亮点',
-          news_0: '盘点、姿态、余料、估重引擎在长春皓月智慧养牛项目部署接入；AI 调度中台原型纳管 5 个引擎。',
+          news_0: '盘点、姿态、余料、估重引擎在长春皓月智慧养牛项目部署接入；AI 调度中台纳管 5 个引擎。',
           news_1: 'TaxoSeg 海报获<a href="https://douagri.me/news-conference-2026.html">第六届植被病虫害遥感大会</a>（杭州）最佳 Poster 奖。',
           news_2: '第一作者论文 <strong>TaxoSeg</strong> 发表于 <i>Smart Agricultural Technology</i>（<a href="https://doi.org/10.1016/j.atech.2026.102611">DOI</a>）。',
           news_3: '加入河南讯飞人工智能科技有限公司任算法工程师（实习），担任长春皓月集团智慧养牛项目算法组负责人。',
@@ -471,7 +480,7 @@
           gal_label: '牛场项目代表性成果',
           gal_depth: '<b>深度相机估重。</b>称重台上方主动双目深度相机同步采集的 RGB、深度与牛体掩膜——深度图是模型输入。',
           gal_platform: '<b>AI 调度中台。</b>5 个引擎的注册、路由、发布快照与任务日志。',
-          exp_cow_list: '<li><strong>项目统筹与现场部署：</strong>将牧场盘点、饲喂与个体监测需求拆为 8 项算法任务并管理算法组分工；按算法需求确定相机安装高度与采图规范，与牧场、UWB 厂商、交付安装人员及平台前端团队对齐接口与字段。</li><li><strong>盘点与姿态引擎：</strong>用 YOLOv8L-seg 对轨道巡检机器人鱼眼图与固定机位图像做牛只实例分割；盘点引擎与姿态引擎现场准确率 99%+（引擎口径），姿态模型验证集掩膜 mAP50 为 0.981。</li><li><strong>余料引擎：</strong>取每栏中间停靠点的云台图对整槽余料分级；现场准确率 95%+。</li><li><strong>估重模型：</strong>用主动双目深度相机采集并构建数据集，基于深度学习完成牛只分割与体重预测；体重误差 ±4%。</li><li><strong>UWB 与视觉融合：</strong>负责 UWB 选型调研与融合方案；对齐 UWB 与相机的时间、坐标，按栏位筛选候选耳号，并与盘点、姿态、估重引擎对接匹配个体身份；在 T4 上以模拟定位验证，识别准确率 95%。</li><li><strong>AI 调度中台（原型，演示运行时）：</strong>引擎注册与版本管理、按牛舍 / 机器人 / 策略的路由与执行顺序编排、发布快照与回滚、任务日志与运行监控；纳管 5 个引擎。</li>',
+          exp_cow_list: '<li><strong>项目统筹与现场部署：</strong>将牧场盘点、饲喂与个体监测需求拆为 8 项算法任务并管理算法组分工；按算法需求确定相机安装高度与采图规范，与牧场、UWB 厂商、交付安装人员及平台前端团队对齐接口与字段。</li><li><strong>盘点与姿态引擎：</strong>用 YOLOv8L-seg 对轨道巡检机器人鱼眼图与固定机位图像做牛只实例分割；盘点引擎与姿态引擎现场准确率 99%+（引擎口径），姿态模型验证集掩膜 mAP50 为 0.981。</li><li><strong>余料引擎：</strong>取每栏中间停靠点的云台图对整槽余料分级；现场准确率 95%+。</li><li><strong>估重模型：</strong>用主动双目深度相机采集并构建数据集，基于深度学习完成牛只分割与体重预测；体重误差 ±4%。</li><li><strong>UWB 与视觉融合：</strong>负责 UWB 选型调研与融合方案；对齐 UWB 与相机的时间、坐标，按栏位筛选候选耳号，并与盘点、姿态、估重引擎对接匹配个体身份；在 T4 上以模拟定位验证，识别准确率 95%。</li><li><strong>AI 调度中台：</strong>引擎注册与版本管理、按牛舍 / 机器人 / 策略的路由与执行顺序编排、发布快照与回滚、任务日志与运行监控；纳管 5 个引擎。</li>',
           exp_cow_stats: '<span class="exp-stat"><b>99%+</b> 盘点与姿态</span><span class="exp-stat"><b>95%+</b> 余料</span><span class="exp-stat"><b>±4%</b> 估重误差</span><span class="exp-stat"><b>95%</b> UWB 与视觉个体识别</span>',
           exp_pig_title: '中粮家佳康 · 智慧养殖猪场',
           exp_pig_tag: '核心算法开发',
