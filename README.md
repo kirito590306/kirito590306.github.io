@@ -25,6 +25,8 @@ Live site: https://kirito590306.github.io/
 - Page sections: About, News & Highlights, Experience (cattle + pig projects, the core), Research Interests, Publications, Education, Awards, Friends. The Experience role cards use `.exp-role*` classes appended to `theme-luka.css`.
 - The page is bilingual (English / 中文). The `I18N` dictionary near the bottom of `index.html` holds both language versions of every string; the nav button switches language and saves the choice in `localStorage('lang')`.
 - The Friends section is `#friends` in `index.html`; the card styles are at the bottom of `theme-luka.css`.
+- The cattle project gallery is `.exp-gallery` inside the Haoyue Experience card (9 webp figures under `assets/img/haoyue-*`, click to open the lightbox); captions live in `gal_*` keys of the I18N dictionary.
+- Layout is 1320px wide with a 300px fixed sidebar (breakpoint 1180px).
 - Replace `assets/cv/Erkun_Zhang_CV.pdf` and the avatar to update the CV and photo.
 
 ## Deploy
